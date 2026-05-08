@@ -16,13 +16,13 @@ catalog:
   "@trpc/tanstack-react-query": ^11.7.1
   "@types/node": ^22.18.12
   "@vitejs/plugin-react": 5.1.0
-  better-auth: 1.4.0-beta.9
+  better-auth: 1.4.9
   eslint: ^9.38.0
   prettier: ^3.6.2
   tailwindcss: ^4.1.16
   typescript: ^5.9.3
   zod: ^4.1.12
-  vite: 7.1.12
+  vite: 7.3.2
 
 catalogs:
   react19:
@@ -40,7 +40,7 @@ onlyBuiltDependencies:
 overrides:
   "@types/minimatch": 5.1.2
   lightningcss: 1.30.1
-  vite: 7.1.12
+  vite: 7.3.2
 
 publicHoistPattern:
   - "@ianvs/prettier-plugin-sort-imports"
